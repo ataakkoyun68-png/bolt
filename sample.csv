@@ -1,0 +1,6 @@
+date,type,category,amount,description,account,currency,merchant,entity_type
+2024-01-15,income,Freelance,5000,Web Tasarım Projesi,Ana Hesap,USD,Müşteri A,business
+2024-01-20,expense,Yemek,150,Kahvaltı,Kredi Kartı,TRY,Kafe X,personal
+2024-01-25,income,Consulting,3000,Danışmanlık Hizmeti,Ana Hesap,TRY,Şirket Y,business
+2024-02-01,expense,Ofis Malzemeleri,500,Yazılım Lisansı,Ana Hesap,USD,,business
+2024-02-05,expense,Transport,250,Taksi,Kredi Kartı,TRY,Uber,personal
