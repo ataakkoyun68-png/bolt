@@ -16,7 +16,7 @@ React + TypeScript + Vite + Tailwind CSS ile geliştirilmiş, modern ve profesyo
 
 ### Kurulum
 ```bash
-cd /Users/ecekarakas/Desktop/bolt
+cd Finance-and-Accounting-Management-System
 npm install
 npm run dev
 ```
